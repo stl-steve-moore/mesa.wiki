@@ -44,13 +44,13 @@
         <td>All</td>
     </tr>
     <tr>
-        <td>Installation Guide: From Source (Rather old, needs some work) </td>
+        <td><a href="mesa_install_from_source.pdf">Installation Guide: From Source (Rather old, needs some work)</a> </td>
         <td>2004</td>
         <td>&nbsp;</td>
         <td>&nbsp;</td>
     </tr>
     <tr>
-        <td>CTN/MESA Utility Programs</td>
+        <td><a href="ctn_mesa_utilities.pdf">CTN/MESA Utility Programs</a></td>
         <td align="center">2002.06.17</td>
         <td align="center">6.0.0</td>
         <td align="center">&nbsp;</td>
@@ -88,7 +88,7 @@
         <td>&nbsp;</td>
     </tr>
     <tr>
-        <td><a href="pdf/kerberos_notes.pdf">Kerberos Notes</a></td>
+        <td><a href="kerberos_notes.pdf">Kerberos Notes</a></td>
         <td>&nbsp;</td>
         <td>&nbsp;</td>
         <td>&nbsp;</td>
