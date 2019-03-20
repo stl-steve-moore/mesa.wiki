@@ -7,8 +7,7 @@
     categories: </p>
 <ul>
     <li><a href="#mir_tools">MIR MESA:</a>
-        <span lang="en-us">This includes Cardiology, IT Infrastructure, and Radiology
-            tests</span></li>
+        This includes Cardiology, IT Infrastructure, and Radiology tests</li>
     <li>
         <a href="#visualization">Visualization</a> (softcopy/hardcopy consistency): DICOMScope
         from OFFIS </li>
@@ -29,7 +28,7 @@
   <tr>
     <td>VMware / CentOS </td>
     <td>VMware</td>
-    <td><a href="bin/CentOS-7.0-1406-x86_64_MESA_16.2.0.ova"
+    <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/CentOS-7.0-1406-x86_64_MESA_16.2.0.ova"
               >CentOS-7.0-1406-x86_64_MESA_16.2.0.ova</a></td>
     <td><a href="../doc/pdf/mesa_install_vmware.pdf">mesa_install_vmware.pdf</a></td>
   </tr>
@@ -65,7 +64,7 @@
       <p>Windows XP / SQL Server 2008 Express</p>
       <p>Windows 7 Enterprise / SQL 2008 </p></td>
     <td>Precompiled</td>
-    <td><a href="bin/w32_MESA_16.1.0.zip">w32_MESA_16.1.0.zip</a>
+    <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/w32_MESA_16.1.0.zip">w32_MESA_16.1.0.zip</a>
         <br />perl: <a href="http://www.activestate.com">http://www.activestate.com</a></td>
     <td><a href="https://wiki.ihe.net/index.php/Installation_Guide:_Windows_/_Binary">Windows Binary</a></td>
   </tr>
@@ -94,23 +93,23 @@
     <th>Description</th>
   </tr>
   <tr>
-    <td><a href="data/MESA-storage-A_12_5_0.zip">MESA-storage-A_12_5_0.zip</a></td>
+    <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/MESA-storage-A_12_5_0.zip">MESA-storage-A_12_5_0.zip</a></td>
     <td>Card, Eye Care, Rad, ITI</td>
     <td>Needed by all domains listed </td>
   </tr>
   <tr>
-    <td><a href="data/MESA-storage-B_10_11_0.zip">MESA-storage-B_10_11_0.zip</a></td>
+    <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/MESA-storage-B_10_11_0.zip">MESA-storage-B_10_11_0.zip</a></td>
     <td>Radiology</td>
     <td>Only for Mammography tests </td>
   </tr>
   <tr>
-    <td><a href="data/irwf-20080303.iso">irwf-20080303.iso</a></td>
+    <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/irwf-20080303.iso">irwf-20080303.iso</a></td>
     <td>Rad</td>
     <td><p>ISO of CD for IRWF tests </p>
         <p>IRWF-FUSION-2006 CD </p></td>
   </tr>
   <tr>
-    <td><a href="data/irwf-20080303.zip">irwf-20080303.zip</a></td>
+    <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/irwf-20080303.zip">irwf-20080303.zip</a></td>
     <td>Rad</td>
     <td>zip file of the IRWF test set </td>
   </tr>
