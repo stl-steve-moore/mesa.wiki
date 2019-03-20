@@ -12,4 +12,4 @@ Please send questions or suggestions for improvement to Steve Moore (MIR): moore
 
 Downloads
 
-[Documentation Index]([[Documentation_Index]])
+[MESA Documentation Index]([[MESA Documentation_Index]])
