@@ -31,4 +31,24 @@
         <td>15.0.0</td>
         <td bgcolor="#FFFF00">Highly encouraged to use this. It is all packaged and ready to go</td>
     </tr>
+    <tr>
+        <td><a href="http://ihewiki.wustl.edu/wiki/index.php/Installation_Guide:_Unix_/_Binary"
+                >Installation Guide: Unix / Binary</a></td>
+        <td>2006.11.14</td>
+        <td>10.9.0</td>
+        <td>All</td>
+    </tr>
+    <tr>
+        <td><a href="http://ihewiki.wustl.edu/wiki/index.php/Installation_Guide:_Windows_/_Binary"
+                >Installation Guide: Windows / Binary</a></td>
+        <td>2006.11.14</td>
+        <td>10.9.0</td>
+        <td>All</td>
+    </tr>
+    <tr>
+        <td>Installation Guide: From Source (Rather old, needs some work) </td>
+        <td>2004</td>
+        <td>&nbsp;</td>
+        <td>&nbsp;</td>
+    </tr>
 </table>
