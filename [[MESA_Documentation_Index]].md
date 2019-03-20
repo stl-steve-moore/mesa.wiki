@@ -19,4 +19,16 @@
         <td><center>&nbsp;</center></td>
         <td>Card, ITI, Rad</td>
     </tr>
+    <tr>
+        <td>MESA Release Notes</td>
+        <td>&nbsp;</td>
+        <td>13.2.0</td>
+        <td>All</td>
+    </tr>
+    <tr>
+        <td>Installation Guide: VMware / ubuntu</td>
+        <td>2011.10.18</td>
+        <td>15.0.0</td>
+        <td bgcolor="#FFFF00">Highly encouraged to use this. It is all packaged and ready to go</td>
+    </tr>
 </table>
