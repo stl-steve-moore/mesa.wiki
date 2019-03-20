@@ -8,13 +8,13 @@
         <th>Comments</th>
     </tr>
     <tr>
-        <td>[[MESA_Software_Copyright]]</td>
+        <td>[MESA Software Copyright]([[MESA_Software_Copyright]])</td>
         <td align="center">2002.04.15</td>
         <td>&nbsp;</td>
         <td>Card, ITI, Rad</td>
     </tr>
     <tr>
-        <td>MESA Overview</td>
+        <td>[MESA Overview]([[MESA_Overview]])</td>
         <td align="center"><center>2000.03.16</center></td>
         <td><center>&nbsp;</center></td>
         <td>Card, ITI, Rad</td>
