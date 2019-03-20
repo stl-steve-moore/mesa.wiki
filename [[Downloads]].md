@@ -30,7 +30,7 @@
     <td>VMware</td>
     <td><a href="ftp://ftp.ihe.net/WUSTL_Tools/MESA/CentOS-7.0-1406-x86_64_MESA_16.2.0.ova"
               >CentOS-7.0-1406-x86_64_MESA_16.2.0.ova</a></td>
-    <td><a href="../doc/pdf/mesa_install_vmware.pdf">mesa_install_vmware.pdf</a></td>
+    <td><a href="mesa_install_vmware.pdf">mesa_install_vmware.pdf</a></td>
   </tr>
 <!--
   <tr>
