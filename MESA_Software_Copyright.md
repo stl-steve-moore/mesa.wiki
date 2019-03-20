@@ -1,4 +1,4 @@
-`Copyright (C) 1999 - 2002, HIMSS, RSNA and Washington University
+Copyright (C) 1999 - 2002, HIMSS, RSNA and Washington University
  
 
 The MESA test tools software and supporting documentation were
@@ -26,4 +26,4 @@ this software and prepare derivative works based upon this software.
 However, any distribution of this software source code or supporting
 documentation or derivative works (source code and supporting
 documentation) must include the three paragraphs of this copyright
-notice.`
+notice.
