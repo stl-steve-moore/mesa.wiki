@@ -8,7 +8,7 @@
         <th>Comments</th>
     </tr>
     <tr>
-        <td>Software Copyright</td>
+        <td>[[MESA_Software_Copyright]]</td>
         <td align="center">2002.04.15</td>
         <td>&nbsp;</td>
         <td>Card, ITI, Rad</td>
