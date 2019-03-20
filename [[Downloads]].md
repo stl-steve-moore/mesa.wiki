@@ -1,7 +1,6 @@
 # MESA Download Page
     <h1> MESA Software Release: Public Version </h1>
     <h3>Test Software for Cardiology, Eye Care, ITI, Radiology</h3>
-
     <h2> Version <span lang="en-us">16.0.0</span>: 6-Nov-2013</h2>
     <p> Welcome to the MESA software distribution page. The tools are roughly divided into these
         categories: </p>
