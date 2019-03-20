@@ -122,8 +122,8 @@
         <h2><a name="visualization"></a>Visualization Tools</h2> The test tools for
           softcopy/hardcopy consistency were developed under contract with O-Tech, Kuratorium
           OFFIS e. V., and the Institute for Microtherapy.&nbsp; The test tools and test plans
-          are found on the <a href="../../12.x/display_consistency/index.html">Software
-          Consistency Page</a>. <br /> OFFIS may have newer versions of the DICOMScope
+          are found on the <a href="IHE_Display_Consistency.md">IHE Display
+          Consistency page</a>. <br /> OFFIS may have newer versions of the DICOMScope
           tool. The OFFIS DICOM URL is <a href="http://dicom.offis.de">http://dicom.offis.de</a>
     </td>
   </tr>
