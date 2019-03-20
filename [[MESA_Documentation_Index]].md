@@ -75,8 +75,8 @@
     </tr>
     <tr>
         <td><p>These documents are now moved to our wiki </p>
-            <p><a href="http://ihewiki.wustl.edu/wiki/index.php/Pre-Connectathon/MESA_Software"
-                    >http://ihewiki.wustl.edu/wiki/index.php/Pre-Connectathon/MESA_Software</a></p></td>
+            <p><a href="https://wiki.ihe.net/index.php/Pre-Connectathon/MESA_Software"
+                    >https://wiki.ihe.net/index.php/Pre-Connectathon/MESA_Software</a></p></td>
         <td align="center">&nbsp;</td>
         <td>&nbsp;</td>
         <td>&nbsp;</td>
