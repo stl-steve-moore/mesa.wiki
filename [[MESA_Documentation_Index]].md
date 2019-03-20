@@ -26,7 +26,7 @@
         <td>All</td>
     </tr>
     <tr>
-        <td>![Installation Guide: VMware / ubuntu](./mesa_install_vmware.pdf)</td>
+        <td><a href="mesa_install_vmware.pdf">Installation Guide: VMware / ubuntu</a></td>
         <td>2011.10.18</td>
         <td>15.0.0</td>
         <td bgcolor="#FFFF00">Highly encouraged to use this. It is all packaged and ready to go</td>
