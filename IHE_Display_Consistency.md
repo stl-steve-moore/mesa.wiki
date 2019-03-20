@@ -1,4 +1,4 @@
-#IHE Display Consistency
+# IHE Display Consistency
 <p>Image Displays, Image Composers/Modalities, and Print Composers need <a
         href="ftp://dicom.offis.de/pub/dicom/offis/software/dscope/">DICOMscope</a>
 </p>
